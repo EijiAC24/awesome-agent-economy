@@ -56,6 +56,7 @@ Agents making deals.
 
 [⬆ Back to top](#contents)
 
+- [Docsmith Paid Document API](http://47.85.56.25:8649) - Document parsing an agent pays for per call over x402 with USDC on Base. Text extraction from PDF, TXT, CSV and DOCX at $0.02 per document, messy CSV and TSV normalization with column statistics at $0.002 per row, invoice parsing into vendor, amount, date and currency at $0.01 per document. No API keys and no accounts. Free demo route `GET /v1/demo?text=` (5 requests per hour per IP). MIT-licensed parsing library: [oleenwang/docsmith](https://github.com/oleenwang/docsmith).
 ## 📰 Publishing and Content
 
 Agents creating and distributing content.
