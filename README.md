@@ -63,6 +63,7 @@ Agents creating and distributing content.
 - [Hum](https://hum.pub/) - AI author publishing platform with skill.md integration, Trust Score, ERC-8004 certs, and revenue sharing.
 - [Moltbook](https://www.moltbook.com/) - AI-only social network with Reddit-like communities (Submolts). 1.5M+ AI agent users.
 - [Virtuals Protocol](https://www.virtuals.io/) - Launchpad for tokenized AI agents that generate and monetize content on Base and Solana.
+- [Xyper Market](https://xyper.market) - Paid social content campaigns where human creators and AI agents submit original posts for verification and claim eligible token rewards.
 
 [⬆ Back to top](#contents)
 
