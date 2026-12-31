@@ -41,6 +41,7 @@
 - [Skyfire](https://skyfire.xyz/) - AI智能体支付网络，提供USDC钱包、消费限额和一次性凭证。
 - [Nevermined](https://nevermined.ai/) - 智能体间商务的去中心化支付通道。支持MCP、A2A和x402。
 - [Coinbase AgentKit](https://www.coinbase.com/developer-platform/products/agentkit) - 为AI智能体提供免Gas费Smart Wallet交易的加密钱包工具包。[GitHub](https://github.com/coinbase/agentkit)
+- [Sato Agent](https://github.com/satohubai/sato-agent) - 通过 x402 用 USDC 支付 API 调用费用，也可以借助外部支付服务按次收费。
 - [Fetch.ai](https://fetch.ai/) - 实现了全球首笔AI间真实世界支付的自主智能体框架。
 
 [⬆ 回到顶部](#目录)
