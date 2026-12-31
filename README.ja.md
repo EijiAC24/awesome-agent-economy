@@ -41,6 +41,7 @@
 - [Skyfire](https://skyfire.xyz/) - USDCウォレット、支出制限、使い捨てクレデンシャルを備えたAIエージェント向け決済ネットワーク。
 - [Nevermined](https://nevermined.ai/) - エージェント間コマースのための分散型決済レール。MCP、A2A、x402をサポート。
 - [Coinbase AgentKit](https://www.coinbase.com/developer-platform/products/agentkit) - ガスレスSmart Walletトランザクション付きのAIエージェント向け暗号ウォレットツールキット。[GitHub](https://github.com/coinbase/agentkit)
+- [Sato Agent](https://github.com/satohubai/sato-agent) - x402 経由で API の利用料を USDC で支払えます。外部の決済ファシリテーターを使えば、リクエストごとに料金を受け取ることもできます。
 - [Fetch.ai](https://fetch.ai/) - 世界初のAI間実取引決済を実現した自律エージェントフレームワーク。
 
 [⬆ トップに戻る](#目次)

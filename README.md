@@ -41,6 +41,7 @@ How agents pay and get paid.
 - [Skyfire](https://skyfire.xyz/) - Payment network for AI agents with USDC wallets, spending limits, and single-use credentials.
 - [Nevermined](https://nevermined.ai/) - Decentralized payment rails for agent-to-agent commerce. Supports MCP, A2A, and x402.
 - [Coinbase AgentKit](https://www.coinbase.com/developer-platform/products/agentkit) - Toolkit giving AI agents a crypto wallet with gasless Smart Wallet transactions. [GitHub](https://github.com/coinbase/agentkit)
+- [Sato Agent](https://github.com/satohubai/sato-agent) - Pay for API calls in USDC over x402 or charge per request using a separate payment facilitator.
 - [Fetch.ai](https://fetch.ai/) - Autonomous agent framework with the world's first AI-to-AI real-world payment.
 
 [⬆ Back to top](#contents)
